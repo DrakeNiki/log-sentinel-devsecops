@@ -28,7 +28,7 @@ jobs:
         run: bandit -r app -q
 
       - name: Run tests (pytest)
-        run: pytest -v
+        run: python -m pytest -v
 
   docker-build:
     needs: test-and-security
