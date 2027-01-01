@@ -1,5 +1,6 @@
 import re
-from datetime import datetime, timezone
+from datetime import UTC, datetime
+
 from app.schemas import LogEntry
 
 SUSPICIOUS_PATTERNS = [
@@ -26,7 +27,7 @@ def analyze_log(entry: LogEntry) -> dict:
     result = {
         "is_anomaly": is_anomaly,
         "reasons": reasons,
-        "checked_at": datetime.now(timezone.utc).isoformat(),
+        "checked_at": datetime.now(UTC).isoformat(),
         "log_entry": entry.model_dump(),
     }
 

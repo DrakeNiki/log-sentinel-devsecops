@@ -1,4 +1,5 @@
 from fastapi import FastAPI, Query
+
 from app.config import settings
 from app.schemas import LogEntry
 from app.services.detector import analyze_log, anomalies_store

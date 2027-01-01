@@ -1,5 +1,6 @@
 from pydantic_settings import BaseSettings
 
+
 class Settings(BaseSettings):
     app_name: str = "Log Sentinel Security Pipeline"
     debug_mode: bool = False
