@@ -1,0 +1,9 @@
+services:
+  log-sentinel:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_NAME=Log Sentinel
+      - DEBUG_MODE=False
+    restart: unless-stopped
